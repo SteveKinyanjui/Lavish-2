@@ -1,0 +1,54 @@
+<!--
+<g transform="translate(10,10)">
+<rect x="0" y="10" width="90" height="80" rx="10" fill="#b0486e" />
+<rect x="95" y="10" width="250" height="80" rx="8" fill="none" />
+<path d="M45 10 v-10 a10 10 0 0 1 10 -10 h10 a10 10 0 0 1 10 10 v10" fill="#ffdee9" transform="translate(0,0)" opacity="0.95" />
+<path d="M45 10 h0" stroke="#fff"/>
+<!-- ribbon -->
+<path d="M0 40 q46 -30 90 0" fill="#ffdee9" opacity="0.95" transform="translate(0,0)" />
+<!-- text -->
+<text x="120" y="58" font-family="'Segoe UI', Roboto, Arial" font-size="28" fill="#2b2b2b" font-weight="700">Lavish</text>
+<text x="120" y="84" font-family="'Segoe UI', Roboto, Arial" font-size="16" fill="#6b6b6b">Gift Shop</text>
+</g>
+</svg>
+
+
+
+
+===== FILE: /templates/page.shipping-policy.liquid =====
+<div class="wrap content">
+<h1>Shipping policy</h1>
+<p>Lavish Gift Shop ships across Kenya. Standard delivery 2–5 business days from order confirmation. Express 1–2 days available at checkout for Nairobi and select cities. Delivery fees are calculated at checkout based on weight and destination.</p>
+<h3>Processing</h3>
+<p>Orders are processed Monday–Saturday. Orders placed on Sundays or public holidays are processed the next business day.</p>
+<h3>International</h3>
+<p>We currently only ship within Kenya. For international enquiries, contact us at lavishgifthub@gmail.com.</p>
+</div>
+
+
+
+
+===== FILE: /templates/page.refund-policy.liquid =====
+<div class="wrap content">
+<h1>Refund & returns policy</h1>
+<p>We want you to love your purchase. If you're not satisfied, contact us within 7 days of delivery for guidance. Eligible returns must be unused and in original condition. Refunds are processed within 7–10 business days after we receive and inspect the item.</p>
+<p>Certain items (personalized gifts, perishable goods) may not be eligible for returns. Contact support for exceptions.</p>
+</div>
+
+
+
+
+===== FILE: /templates/page.terms-of-service.liquid =====
+<div class="wrap content">
+<h1>Terms of service</h1>
+<p>By using this store you agree to the terms outlined here. Details include ordering, payments, intellectual property, and limitations of liability. This theme includes a simple template — update legal sections to match your business policies and regulatory requirements.</p>
+</div>
+
+
+
+
+===== FILE: /templates/page.privacy-policy.liquid =====
+<div class="wrap content">
+<h1>Privacy policy</h1>
+<p>We respect your privacy. We collect the minimum necessary information to process orders and communicate with customers. We do not sell personal data. For details about cookies, data retention and your rights contact lavishgifthub@gmail.com.</p>
+</div>
